@@ -1,0 +1,212 @@
+# noa-newborn
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>広島 ニューボーンフォト | akemi Newborn Photography</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Zen+Maru+Gothic:wght@400;500;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'main-br': '#6D5346',      // メインカラー：ブラウン
+                        'accent-pk': '#D4A3A3',    // アクセントカラー：くすみピンク
+                        'bg-beige': '#F5F0E6',     // 背景色：くすみベージュ
+                        'white-soft': '#FAF9F6',
+                    },
+                    fontFamily: {
+                        'zen': ['"Zen Maru Gothic"', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Zen Maru Gothic', sans-serif;
+            color: #6D5346;
+            background-color: #F5F0E6;
+            line-height: 1.8;
+        }
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+        }
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+        .img-mask {
+            border-radius: 60% 40% 70% 30% / 40% 50% 60% 50%;
+            overflow: hidden;
+        }
+        .soft-shadow {
+            box-shadow: 0 10px 30px -10px rgba(109, 83, 70, 0.2);
+        }
+        .plan-card {
+            transition: all 0.3s ease;
+        }
+        .plan-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px -15px rgba(212, 163, 163, 0.4);
+        }
+        .scroll-reveal {
+            opacity: 0;
+            transition: all 1s;
+        }
+        .reveal-visible {
+            opacity: 1;
+        }
+        /* ふんわりアニメーション */
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+        .animate-float {
+            animation: float 4s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body class="overflow-x-hidden">
+
+    <!-- 1. ヒーローセクション -->
+    <header class="relative min-h-screen flex flex-col md:flex-row items-center justify-center px-6 md:px-12 py-12 max-w-7xl mx-auto overflow-hidden">
+        <div class="w-full md:w-1/2 z-10 text-center md:text-left fade-in">
+            <span class="inline-block px-4 py-1 rounded-full bg-accent-pk text-white text-xs font-bold tracking-widest mb-6">NEWBORN PHOTOGRAPHY</span>
+            <h1 class="text-3xl md:text-5xl font-bold leading-relaxed md:leading-[1.6] mb-6 text-main-br">
+                生まれてきてくれて<br>
+                <span class="text-accent-pk">ありがとう</span>を<br>
+                写真に残しませんか？
+            </h1>
+            <p class="text-sm md:text-lg opacity-80 mb-10 leading-loose">
+                広島で、元産婦人科看護師ママカメラマンが撮る<br class="hidden md:block">ニューボーンフォト
+            </p>
+            <a href="#contact" class="inline-flex items-center justify-center bg-accent-pk text-white px-10 py-5 rounded-full font-bold shadow-lg hover:opacity-90 transition-all text-lg">
+                <i data-lucide="message-circle" class="mr-2 w-5 h-5"></i>
+                LINEで無料相談する
+            </a>
+        </div>
+        <div class="w-full md:w-1/2 mt-12 md:mt-0 flex justify-center items-center relative fade-in">
+            <div class="relative w-full max-w-md animate-float">
+                <!-- 装飾用円形背景 -->
+                <div class="absolute -top-10 -right-10 w-64 h-64 bg-accent-pk/10 rounded-full blur-3xl"></div>
+                <!-- メイン写真 -->
+                <img src="https://images.unsplash.com/photo-1544126592-807ade215a0b?q=80&w=1200&auto=format&fit=crop" 
+                     alt="" 
+                     class="relative z-10 w-full h-auto img-mask soft-shadow aspect-[4/5] object-cover">
+            </div>
+        </div>
+    </header>
+
+    <!-- 2. 自己紹介セクション -->
+    <section class="py-24 px-6 bg-white-soft">
+        <div class="max-w-4xl mx-auto text-center fade-in">
+            <i data-lucide="sparkles" class="w-8 h-8 mx-auto text-accent-pk mb-6"></i>
+            <h2 class="text-2xl md:text-3xl font-bold mb-10 leading-relaxed">
+                はじめまして。<br>
+                着付けもできる3児のママカメラマンのakemiです。
+            </h2>
+            <div class="space-y-6 text-main-br/90 leading-loose">
+                <p>このページをご覧いただき、ありがとうございます。</p>
+                <p>赤ちゃんから大人まで「今しかない瞬間」を<br>やさしく、あたたかく残すことを大切にしています。</p>
+                <p>自然な光の中で、その人らしい表情、ご家族の空気感。<br>未来で見返したときに、あのときの気持ちまで思い出せるような、<br>そんな写真をお届けしています。</p>
+                <p>はじめての撮影で不安な方も、人見知りのお子さまも、<br>安心して過ごせる空間づくりを大切にしていますので、<br>どうぞお気軽にご相談くださいね。</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. おすすめポイントセクション -->
+    <section class="py-24 px-6 max-w-6xl mx-auto">
+        <div class="text-center mb-16 fade-in">
+            <h2 class="text-2xl md:text-3xl font-bold inline-block border-b-2 border-accent-pk pb-4">おすすめポイント</h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Point 1 -->
+            <div class="bg-white p-8 rounded-3xl soft-shadow fade-in">
+                <div class="w-12 h-12 bg-bg-beige rounded-2xl flex items-center justify-center text-accent-pk mb-6">
+                    <i data-lucide="award"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">確かな実績と技術</h3>
+                <p class="text-sm opacity-80">ニューボーンフォト研修済み。撮影実績述べ800件以上の経験から、ベストな一枚を撮影します。</p>
+            </div>
+            <!-- Point 2 -->
+            <div class="bg-white p-8 rounded-3xl soft-shadow fade-in">
+                <div class="w-12 h-12 bg-bg-beige rounded-2xl flex items-center justify-center text-accent-pk mb-6">
+                    <i data-lucide="heart-handshake"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">元産婦人科看護師</h3>
+                <p class="text-sm opacity-80">新生児ケアのプロ。赤ちゃんの安全と健康を最優先に考えた、安心の撮影を提供します。</p>
+            </div>
+            <!-- Point 3 -->
+            <div class="bg-white p-8 rounded-3xl soft-shadow fade-in">
+                <div class="w-12 h-12 bg-bg-beige rounded-2xl flex items-center justify-center text-accent-pk mb-6">
+                    <i data-lucide="home"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">ご自宅へ出張撮影</h3>
+                <p class="text-sm opacity-80">家が散らかっていても大丈夫。3畳ほどのスペースで撮影可能です。東区のおうちスタジオもOK。</p>
+            </div>
+            <!-- Point 4 -->
+            <div class="bg-white p-8 rounded-3xl soft-shadow fade-in">
+                <div class="w-12 h-12 bg-bg-beige rounded-2xl flex items-center justify-center text-accent-pk mb-6">
+                    <i data-lucide="smile"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">ママ目線で寄り添う</h3>
+                <p class="text-sm opacity-80">3児のママ、カウンセリング経験あり。赤ちゃんやママの体調を最優先にペースを合わせます。</p>
+            </div>
+            <!-- Point 5 -->
+            <div class="bg-white p-8 rounded-3xl soft-shadow fade-in">
+                <div class="w-12 h-12 bg-bg-beige rounded-2xl flex items-center justify-center text-accent-pk mb-6">
+                    <i data-lucide="users"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">家族みんなが主役</h3>
+                <p class="text-sm opacity-80">パパ、ママ、兄弟、ペットも主役。自然な笑顔も、きちんとした記念写真も両方大切に残します。</p>
+            </div>
+            <!-- Point 6 -->
+            <div class="bg-white p-8 rounded-3xl soft-shadow fade-in">
+                <div class="w-12 h-12 bg-bg-beige rounded-2xl flex items-center justify-center text-accent-pk mb-6">
+                    <i data-lucide="camera"></i>
+                </div>
+                <h3 class="text-xl font-bold mb-4">家族の専属カメラマン</h3>
+                <p class="text-sm opacity-80">ニューボーン後の成長写真も承ります。一生のお付き合いができる関係を大切にします。</p>
+            </div>
+        </div>
+
+        <div class="mt-16 text-center fade-in">
+            <p class="text-xl font-bold text-accent-pk italic">「お願いしてよかった」と思っていただける、やさしい時間をお届けします。</p>
+        </div>
+    </section>
+
+    <!-- 4. 撮影料金セクション -->
+    <section class="py-24 px-6 bg-main-br text-white-soft">
+        <div class="max-w-6xl mx-auto">
+            <div class="text-center mb-16 fade-in">
+                <h2 class="text-2xl md:text-3xl font-bold inline-block border-b-2 border-accent-pk pb-4 text-white">撮影料金プラン</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- プラン 1 -->
+                <div class="plan-card bg-white text-main-br p-10 rounded-[40px] flex flex-col items-center text-center">
+                    <h3 class="text-xl font-bold mb-2">ミニプラン</h3>
+                    <div class="text-3xl font-bold text-accent-pk mb-6">27,500<span class="text-sm ml-1 text-main-br">円</span></div>
+                    <ul class="space-y-3 text-sm opacity-80 mb-8 flex-grow">
+                        <li>おくるみ1パターン</li>
+                        <li>パーツフォト</li>
+                        <li>家族写真</li>
+                        <li>データ20枚納品</li>
+                    </ul>
+                </div>
+
+                <!-- プラン 2 -->
+                <div class="plan-card bg-white text-main-br p-10 rounded-[40px] flex flex-col items-center text-center relative border-4 border-accent-pk transform md:-translate-y-4">
+                    <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-accent-pk text-white px-4 py-1 rounded-full text-xs font-bold shadow-md">人気No.1</div>
+                    <h3 class="text-xl font-bold mb-2">スタンダードプラン</h3>
+                    <div cla
